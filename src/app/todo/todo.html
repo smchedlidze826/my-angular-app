@@ -1,0 +1,40 @@
+<div class="todoapp">
+  <h1>Todos</h1>
+  @if (store.todos().length > 0) {
+  <section class="main">
+    <ul class="todo-list">
+      @for (todo of store.filteredTodos(); track todo.id) {
+      <li [class.completed]="todo.completed">
+        <div class="view">
+          <input
+            class="toggle"
+            type="checkbox"
+            [checked]="todo.completed"
+            (change)="store.toggleCompleted(todo.id)"
+          />
+          <label>{{ todo.text }}</label>
+          <button class="destroy" (click)="store.removeTodo(todo.id)">X</button>
+        </div>
+      </li>
+      }
+    </ul>
+  </section>
+
+  <footer class="footer">
+    <span class="todo-count">
+      <strong>{{ store.filteredTodos().length }}</strong> item(s)
+    </span>
+    <ul class="filters">
+      <li>
+        <a [class.selected]="store.filter() === 'all'" (click)="store.updateFilter('all')">All</a>
+      </li>
+      <li>
+        <a [class.selected]="store.filter() === 'pending'" (click)="store.updateFilter('pending')">Active</a>
+      </li>
+      <li>
+        <a [class.selected]="store.filter() === 'completed'" (click)="store.updateFilter('completed')">Completed</a>
+      </li>
+    </ul>
+  </footer>
+  }
+</div>

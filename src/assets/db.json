@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1",
+    "text": "To-do item 1",
+    "completed": false
+  },
+  {
+    "id": "2",
+    "text": "To-do item 2",
+    "completed": true
+  },
+  {
+    "id": "3",
+    "text": "To-do item 3",
+    "completed": false
+  },
+  {
+    "id": "4",
+    "text": "To-do item 4",
+    "completed": true
+  },
+  {
+    "id": "5",
+    "text": "To-do item 5",
+    "completed": false
+  },
+  {
+    "id": "6",
+    "text": "To-do item 6",
+    "completed": false
+  },
+  {
+    "id": "7",
+    "text": "To-do item 7",
+    "completed": true
+  },
+  {
+    "id": "8",
+    "text": "To-do item 8",
+    "completed": false
+  },
+  {
+    "id": "9",
+    "text": "To-do item 9",
+    "completed": true
+  },
+  {
+    "id": "10",
+    "text": "To-do item 10",
+    "completed": false
+  }
+]
